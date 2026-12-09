@@ -65,3 +65,7 @@ Map tiles © OpenStreetMap contributors.
 - Duplicate fix ids: first wins (navaids before fixes). Airway gaps split a segment.
 - The graph search ignores altitude limits. NASR has no one-way airway flag, so one-way rules are ignored too.
 - SIDs and STARs are drawn along the named transition only; their altitude and speed restrictions are not modelled.
+
+## License
+
+Apache-2.0 (see [LICENSE](LICENSE)). `app/vendor/` keeps Leaflet's own BSD-2 license.
